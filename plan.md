@@ -29,5 +29,7 @@ Round-one entry is a Markdown-only Skill package plus proposal under the officia
 ## Done means
 - Skill exists and passes the official static checker and packaging checks.
 - The report states what was and was not tested.
-- Proposal and sample cases are available for review, not submitted.
+- Proposal and sample cases were prepared and **submitted** before the
+  2026-11-16 08:45 CET deadline (operator confirms; no portal receipt saved).
+  Finalists announced 2026-11-27; Round 2 is finalists-only.
 - Device installation and execution are proven on the actual target, or explicitly marked blocked with the information needed to complete them.

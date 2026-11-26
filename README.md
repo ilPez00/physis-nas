@@ -118,5 +118,9 @@ references and explicit gaps for selected NAS documents. This CLI is a
 separate prototype, not part of the round-one package. UGREEN's permitted
 tools, source access, citation capability, and privacy/data flow must be
 verified before making claims about a Skill. The submitted Skill and core
-workflow must comply with the contest's new-work and disclosure rules. No
-registration or submission has been made.
+workflow must comply with the contest's new-work and disclosure rules.
+
+**Status 2026-11-26:** the canonical Round 1 entry is PHYSIS Casefiles in
+`~/dev/physis-ugreen`, and the operator confirms it was submitted manually
+before the 2026-11-16 08:45 CET deadline (no portal receipt saved here).
+Finalists are announced 2026-11-27.

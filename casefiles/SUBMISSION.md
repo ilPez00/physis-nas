@@ -1,6 +1,12 @@
 # Round 1 submission checklist
 
-Round 1 closes **2026-11-16 08:45 CET** (Nov 15, 11:45 pm PT).
+Round 1 closed **2026-11-16 08:45 CET** (Nov 15, 11:45 pm PT).
+
+> **Status 2026-11-26: submitted.** The operator confirms Round 1 was submitted
+> manually before that deadline (no portal receipt is saved in this repo).
+> Finalists are announced 2026-11-27; Round 2 is finalists-only. The checklist
+> below is kept as the record of what was prepared.
+
 Deliverables: a proposal PDF (≤ 1 MB) and a Pre-test Skill ZIP (≤ 10 MB zipped
 and uncompressed, ≤ 1 MB per file, ≤ 100 files).
 

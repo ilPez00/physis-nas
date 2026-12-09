@@ -15,6 +15,10 @@ behind the submission.
 - Python 3 and a working `physis` CLI on `PATH`, or point at one with
   `PHYSIS_BIN=/path/to/physis`.
 - A mounted NAS share. This tool does not mount shares or manage credentials.
+- `textual` for the TUI (`nas_tui.py`) and its tests only — `pip install textual`.
+  Everything else, including `python3 -m unittest discover`, imports and runs
+  without it; `test_nas_tui.py` imports Textual at module level, so without the
+  package discovery reports one import error.
 
 ## Commands
 
@@ -104,12 +108,14 @@ A selector-driven console over one physis world model:
 python3 -m unittest discover -v
 ```
 
-17 tests: scan/search integration, change deltas, seal/verify round-trip and
-tamper detection, duplicate grouping and skip reporting, casefile report,
-refusal honesty, state-placement refusal, and the document inventory
-(allowlist, symlinks, partial-scan safety, path-exact search mapping). The
-integration tests use a temporary local fixture and the Physis binary path
-shown above; they skip if that binary is absent. No actual NAS was tested.
+22 test functions: scan/search integration, change deltas, seal/verify
+round-trip and tamper detection, duplicate grouping and skip reporting,
+casefile report, refusal honesty, state-placement refusal, the document
+inventory (allowlist, symlinks, partial-scan safety, path-exact search
+mapping) and the TUI. Measured 2026-12-09 without `textual`: 15 tests run and
+the TUI module fails to import; with `textual` installed the TUI tests collect
+too. The integration tests use a temporary local fixture and the Physis binary
+path shown above; they skip if that binary is absent. No actual NAS was tested.
 
 ## UGREEN connection
 

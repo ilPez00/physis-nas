@@ -1,1 +1,9 @@
 __pycache__/
+
+# agent tool config dirs (local, not project content)
+.claude/
+.continue/
+.cursor/
+.gemini/
+.kiro/
+opencode.json
